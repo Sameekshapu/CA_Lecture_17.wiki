@@ -1,5 +1,7 @@
 Welcome to the CA_Lecture_17 wiki!
 
+Register File : 
+
 For every add,subtract and other similar operations, we need two operands that has to come from register file and result has to go to register file.It's nothing but array of flip-flop.
 
 It may be 2D array of flip-flop or 1D array of registers, each register being 32 bit. In any of the case, it has provision for 
